@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraryFlow - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="logo-area">
+                <span class="material-symbols-outlined logo-icon">auto_stories</span>
+                <span class="logo-text">LibraryFlow</span>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html" class="nav-item active">
+                    <span class="material-symbols-outlined">home</span> Início
+                </a>
+                <a href="relatorios.html" class="nav-item">
+                    <span class="material-symbols-outlined">bar_chart</span> Relatórios
+                </a>
+                <a href="configuracoes.html" class="nav-item">
+                    <span class="material-symbols-outlined">settings</span> Configurações
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="ajuda.html" class="nav-item">
+                    <span class="material-symbols-outlined">help</span> Ajuda
+                </a>
+            </div>
+        </aside>
+
+        <main class="content-area">
+
+            <header class="header-toolbar">
+                <div class="user-profile">
+                    <span>Olá, Funcionario(a)!</span>
+                </div>
+            </header>
+
+            <section class="dashboard-grid full-flow-grid">
+                <div class="card big-card full-width-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Fluxo de Pessoas</h2>
+                    </div>
+                    <div class="card-body flow-content full-flow-content">
+                        <div class="chart-placeholder line-chart full-chart">
+                            
+                        </div>
+
+                        <div class="total-indicator">
+                            <div class="circle-chart">
+                                <span class="total-number">358</span>
+                            </div>
+                            <span class="total-label">Total: Entradas</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
